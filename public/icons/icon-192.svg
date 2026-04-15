@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192" width="192" height="192">
+  <rect width="192" height="192" rx="40" fill="#7E3E9E"/>
+  <g transform="translate(96, 96)">
+    <!-- Mic body -->
+    <rect x="-20" y="-44" width="40" height="56" rx="20" fill="white"/>
+    <!-- Mic stand arc -->
+    <path d="M -36 0 Q -36 36 0 36 Q 36 36 36 0" fill="none" stroke="white" stroke-width="6" stroke-linecap="round"/>
+    <!-- Mic stand pole -->
+    <line x1="0" y1="36" x2="0" y2="50" stroke="white" stroke-width="6" stroke-linecap="round"/>
+    <!-- Base -->
+    <line x1="-20" y1="50" x2="20" y2="50" stroke="white" stroke-width="6" stroke-linecap="round"/>
+  </g>
+</svg>

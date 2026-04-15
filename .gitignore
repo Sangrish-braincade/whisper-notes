@@ -17,6 +17,11 @@
 /.next/
 /out/
 
+# android build outputs (keep source, ignore compiled artifacts)
+/android/app/build/
+/android/.gradle/
+/android/build/
+
 # production
 /build
 
@@ -39,3 +44,5 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+.vercel
